@@ -1,4 +1,4 @@
-"""Write the octopus ramen illustration to the grader output path."""
+"""Write the rush-hour juggling octopus illustration to the output path."""
 
 import os
 import shutil
