@@ -1,4 +1,4 @@
-"""Write the rush-hour juggling octopus illustration to the output path."""
+"""Write the crane-pulley swinging-bowls octopus illustration to the output path."""
 
 import os
 import shutil
