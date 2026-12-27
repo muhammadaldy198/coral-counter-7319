@@ -1,4 +1,4 @@
-"""Write the crane-pulley swinging-bowls octopus illustration to the output path."""
+"""Write the double-tension crane-and-tower octopus illustration to the output path."""
 
 import os
 import shutil
